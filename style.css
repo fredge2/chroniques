@@ -115,6 +115,46 @@ main {
   margin-bottom: 15px;
 }
 
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 24px;
+  background-color: var(--bg-color);
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  border-radius: 4px;
+  text-decoration: none;
+  font-family: "Cinzel", serif;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-prestige {
+  background-color: var(--accent-color);
+  color: var(--white);
+  border: 1px solid var(--accent-color);
+}
+
+.btn-pastel-green {
+  background-color: #d8ead8; /* Vert pastel doux */
+  color: #354a36; /* Vert foncé lisible */
+  border: 1px solid #a8c6a8; /* Bordure vert sauge assortie */
+}
+
+.btn-pastel-green:hover {
+  background-color: #c5dec5;
+  color: #273828;
+  border-color: #8fb38f;
+}
+
 .hero-image img {
   margin-top: 45px;
   max-width: 100%;
@@ -208,22 +248,7 @@ main {
   margin: 15px 0;
 }
 
-.btn {
-  display: inline-block;
-  padding: 10px 25px;
-  background-color: var(--bg-color);
-  color: var(--primary-color);
-  border: 1px solid var(--primary-color);
-  text-decoration: none;
-  font-family: "Cinzel", serif;
-  transition: all 0.3s;
-  cursor: pointer;
-}
 
-.btn:hover {
-  background-color: var(--primary-color);
-  color: var(--white);
-}
 
 /* Association / Formulaire */
 .contact-container {
@@ -506,5 +531,413 @@ footer {
   main {
     margin: 15px auto;
     padding: 0 10px;
+  }
+}
+/* =========================================
+   PAGE HISTOIRE (Palette Cistercienne)
+   ========================================= */
+
+.histoire-section {
+  margin-top: 30px;
+}
+
+.histoire-section h2,
+.architecture-section h2 {
+  font-size: 22px;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+/* --- Frise chronologique --- */
+.timeline-container {
+  position: relative;
+  max-width: 900px;
+  margin: 30px auto 50px auto;
+  padding: 10px 0;
+}
+
+.timeline-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2px;
+  height: 100%;
+  background-color: var(--border-color);
+}
+
+.timeline-item {
+  display: flex;
+  justify-content: flex-start;
+  padding-bottom: 30px;
+  position: relative;
+}
+
+.timeline-item:nth-child(even) {
+  justify-content: flex-end;
+}
+
+.timeline-date {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--accent-color);
+  color: var(--white);
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-family: "Cinzel", serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  z-index: 1;
+}
+
+.timeline-content {
+  width: 45%;
+  padding: 20px;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  position: relative;
+  margin-top: 28px;
+}
+
+.timeline-content h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: var(--primary-color);
+}
+
+.timeline-content::before {
+  content: "";
+  position: absolute;
+  top: 14px;
+  width: 12px;
+  height: 12px;
+  background-color: var(--white);
+  border-top: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+  transform: rotate(45deg);
+}
+
+.timeline-item:nth-child(odd) .timeline-content::before {
+  right: -7px;
+}
+
+.timeline-item:nth-child(even) .timeline-content::before {
+  left: -7px;
+  transform: rotate(-135deg);
+}
+
+/* --- Patrimoine architectural --- */
+.architecture-section {
+  margin-top: 50px;
+}
+
+.architecture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-top: 25px;
+}
+
+.architecture-item {
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+}
+
+.architecture-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.architecture-content {
+  padding: 20px;
+}
+
+.architecture-content h3 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.architecture-content ul {
+  margin-left: 18px;
+  color: var(--text-color);
+}
+
+.architecture-content li {
+  margin-bottom: 6px;
+}
+
+.architecture-note {
+  text-align: center;
+  font-style: italic;
+  color: var(--primary-color);
+  margin-top: 30px;
+  padding: 18px 24px;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-color);
+  border-radius: 4px;
+}
+
+.histoire-cta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+/* --- Animation douce au défilement --- */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 0.6s ease,
+    transform 0.6s ease;
+}
+
+.reveal-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Adaptation Mobile de la page Histoire --- */
+@media (max-width: 768px) {
+  .timeline-container::before {
+    left: 20px;
+    transform: none;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    justify-content: flex-start;
+    padding-left: 48px;
+  }
+
+  .timeline-date {
+    left: 0;
+    transform: none;
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+  .timeline-content {
+    width: 100%;
+    margin-top: 32px;
+  }
+
+  .timeline-item:nth-child(odd) .timeline-content::before,
+  .timeline-item:nth-child(even) .timeline-content::before {
+    left: -7px;
+    right: auto;
+    transform: rotate(-135deg);
+  }
+
+  .architecture-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   PAGE LE SYMBOLE (Vitrail de Thiébaud & Dossier)
+   ========================================= */
+
+.symbole-hero {
+  border-top: 3px solid var(--accent-color);
+  box-shadow: 0 6px 24px rgba(108, 94, 80, 0.06);
+  padding: 50px;
+}
+
+.symbole-kicker {
+  display: inline-block;
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent-color);
+  margin-bottom: 10px;
+}
+
+.symbole-hero h1 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.symbole-lead {
+  font-size: 17px;
+  margin-bottom: 22px;
+}
+
+.symbole-manifesto {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--primary-color);
+  padding-left: 18px;
+  border-left: 2px solid var(--accent-color);
+}
+
+/* Espace esthétique et séparateur ornemental */
+.symbole-spacer {
+  position: relative;
+  margin: 70px auto;
+  max-width: 520px;
+  text-align: center;
+}
+
+.symbole-spacer::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--border-color);
+  z-index: 0;
+}
+
+.symbole-ornament {
+  position: relative;
+  z-index: 1;
+  display: inline-block;
+  padding: 0 22px;
+  background-color: var(--bg-color);
+  color: var(--accent-color);
+  font-size: 18px;
+}
+
+/* En-tête du dossier sur l'art du vitrail */
+.vitrail-intro {
+  max-width: 760px;
+  margin: 0 auto 45px auto;
+  text-align: center;
+}
+
+.vitrail-intro h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+.vitrail-intro p {
+  color: var(--text-color);
+  line-height: 1.75;
+}
+
+/* Cartes alternées illustrées */
+.vitrail-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.vitrail-card {
+  display: flex;
+  align-items: stretch;
+  background-color: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.02);
+}
+
+.vitrail-card-reverse {
+  flex-direction: row-reverse;
+}
+
+.vitrail-card-image {
+  flex: 0 0 42%;
+}
+
+.vitrail-card-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.vitrail-card-body {
+  flex: 1;
+  padding: 35px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.vitrail-tag {
+  font-family: "Cinzel", serif;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--accent-color);
+  margin-bottom: 8px;
+}
+
+.vitrail-card-body h3 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.vitrail-card-body p {
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.vitrail-card-body p:last-child {
+  margin-bottom: 0;
+}
+
+.vitrail-card-body ul {
+  margin: 8px 0 0 18px;
+  line-height: 1.65;
+}
+
+.vitrail-card-body li {
+  margin-bottom: 8px;
+}
+
+/* Adaptation mobile et tablette */
+@media (max-width: 900px) {
+  .symbole-hero {
+    padding: 30px 20px;
+  }
+
+  .symbole-manifesto {
+    text-align: left;
+  }
+
+  .symbole-spacer {
+    margin: 50px auto;
+  }
+
+  .vitrail-card,
+  .vitrail-card-reverse {
+    flex-direction: column;
+  }
+
+  .vitrail-card-image {
+    flex: none;
+    width: 100%;
+  }
+
+  .vitrail-card-image img {
+    height: 230px;
+    min-height: auto;
+  }
+
+  .vitrail-card-body {
+    padding: 25px 20px;
   }
 }
