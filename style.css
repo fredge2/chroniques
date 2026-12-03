@@ -941,3 +941,38 @@ footer {
     padding: 25px 20px;
   }
 }
+
+/* =========================================
+   COMPLÉMENTS PAGE CONTACT
+   ========================================= */
+
+.form-group select {
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  font-family: "Lora", serif;
+  font-size: 14px;
+  color: var(--text-color);
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: var(--accent-color);
+}
+
+.contact-details {
+  list-style: none;
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid var(--border-color);
+  font-size: 13px;
+}
+
+.contact-details li {
+  margin-bottom: 8px;
+}
+
+.contact-details a {
+  color: var(--accent-color);
+  text-decoration: underline;
+}

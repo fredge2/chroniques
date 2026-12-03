@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Les Chroniques d'Oelenberg | Paul Silène</title>
+    <link rel="canonical" href="https://oelenberg.fr/contact.html" />
+
+    <meta
+      name="description"
+      content="Contactez Paul Silène, auteur des Chroniques d'Oelenberg : questions sur la saga historique, commandes, dédicaces ou presse."
+    />
+    <meta name="author" content="Paul Silène" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Contact — Les Chroniques d'Oelenberg"
+    />
+    <meta
+      property="og:description"
+      content="Une question sur les romans, une commande ou un événement autour d'Oelenberg ? Écrivez directement à l'auteur."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://oelenberg.fr/contact.html" />
+    <meta
+      property="og:image"
+      content="https://oelenberg.fr/assets/oelenberg_deux.webp"
+    />
+    <meta property="og:site_name" content="Les Chroniques d'Oelenberg" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">Patrimoine Chrétien Vivant</div>
+      <button class="burger-menu" aria-label="Ouvrir le menu">☰</button>
+      <nav>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="histoire.html">L'Histoire</a></li>
+          <li><a href="saga.html">La Saga</a></li>
+          <li><a href="symbole.html">Le Symbole</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="association.html">L'Association</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page">
+        <h1>Contacter l'Auteur</h1>
+        <p class="subtitle">
+          Une question sur la saga, une commande ou une demande de rencontre ?
+          Écrivez-nous.
+        </p>
+
+        <div class="contact-container">
+          <div class="contact-info">
+            <img
+              src="assets/oelenberg_deux.webp"
+              alt="Le prieuré d'Oelenberg en Alsace — Contact Paul Silène"
+            />
+            <p>
+              Lecteurs, libraires, organisateurs de salons littéraires ou
+              passionnés d'histoire alsacienne : utilisez ce formulaire pour
+              échanger directement avec <strong>Paul Silène</strong> autour des
+              <em>Chroniques d'Oelenberg</em>.
+            </p>
+            <ul class="contact-details">
+              <li><strong>Lieu d'inspiration :</strong> Abbaye d'Oelenberg, 68950 Reiningue (Alsace)</li>
+              <li><strong>Association :</strong> <a href="association.html">Rejoindre Patrimoine Chrétien Vivant</a></li>
+            </ul>
+          </div>
+
+          <form
+            class="contact-form"
+            name="contact-oelenberg"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            action="/merci.html"
+          >
+            <input type="hidden" name="form-name" value="contact-oelenberg" />
+
+            <p class="hidden">
+              <label>
+                Ne pas remplir ce champ si vous êtes humain :
+                <input name="bot-field" />
+              </label>
+            </p>
+
+            <div class="form-group">
+              <label for="nom">Nom et Prénom :</label>
+              <input type="text" id="nom" name="nom" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Adresse E-mail :</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="sujet">Objet de votre message :</label>
+              <select id="sujet" name="sujet">
+                <option value="Question sur la saga">Question sur la saga</option>
+                <option value="Commande ou boutique">Commande ou boutique</option>
+                <option value="Dédicace, salon ou presse">Dédicace, salon ou presse</option>
+                <option value="Autre demande">Autre demande</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Votre message :</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-pastel-green">
+              Envoyer mon message
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 Les Chroniques d'Oelenberg — Paul Silène. | Réalisation :
+        <a
+          href="https://fgcreation.eu"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="lien-fg"
+          >FG Création</a
+        >
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
